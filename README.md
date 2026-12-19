@@ -9,8 +9,10 @@
 | 入口 | 可以做什么 | 数据与运行条件 |
 | --- | --- | --- |
 | [完整工程](https://github.com/zujunedei-sketch/saig-28-site-inspection/releases/download/v3.2.1-ai28/SAIG-28-win-x64.zip) | 账号与项目权限、本机 AI 初检、退回与重拍、主管签认、报表与备份 | Windows x64。随包提供源码、Node.js、嵌入式 Python、模型和合成样本。SQLite 在首次启动时建立。 |
-| [在线演示](https://hmb28-inspection-7points.driedpoppy1.chatgpt.site) 或 [下载离线演示 HTML](https://github.com/zujunedei-sketch/saig-28-site-inspection/raw/refs/heads/main/HMB28.html) | 用七处合成样本体验师傅打卡、主管复核及进度报表 | 只在当前浏览器操作，不运行完整 CLIP 模型，也不连接工作台数据库。请勿上传真实现场照片。 |
+| [在线演示](https://hmb28-inspection-7points.driedpoppy1.chatgpt.site) 或 解压完整工程后打开 `HMB28.html` | 用七处合成样本体验师傅打卡、主管复核及进度报表 | 只在当前浏览器操作，不运行完整 CLIP 模型，也不连接工作台数据库。请勿上传真实现场照片。 |
 | [应用源码 ZIP](SAIG-28-source.zip) | 阅读代码和查看实现 | 不含全部运行依赖。运行项目请下载上方完整工程。GitHub 自带的 Source code 压缩包也不含完整运行环境。 |
+
+只想下载离线演示时，打开 [HMB28.html 文件页](HMB28.html)，在文件工具栏选择 **Download raw file**，将下载的 `.html` 文件用 Chrome 或 Edge 打开。源码包中的 `prepare.py` 面向早期拆分版本，本页完整工程已包含对应运行依赖。
 
 ## 在 Windows 上启动
 
